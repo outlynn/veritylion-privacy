@@ -1,0 +1,2 @@
+// Veritylion: answers added without a new build (the game downloads this file at start, uses it from the next start).
+// Format as in Resources/Prompts: "@+ question text", then lines "4 answer|answer2". Tiers below 4 are read as 4.

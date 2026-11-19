@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дуэль в Veritylion</title>
+<meta property="og:title" content="Тебя вызывают на дуэль в Veritylion!">
+<meta property="og:description" content="Одинаковые 5 вопросов, старт одновременно. Редкие ответы копают глубже.">
+<style>
+  :root { --bg: #14121f; --panel: #1f1c30; --text: #f2eefc; --dim: #a9a3c4; --gold: #ffd85a; --teal: #1f7a6e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--text);
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; display: flex; align-items: center; justify-content: center; padding: 16px; }
+  main { background: var(--panel); border-radius: 14px; padding: 28px 22px; max-width: 420px; width: 100%; text-align: center; }
+  h1 { font-size: 22px; margin: 0 0 8px; }
+  p { color: var(--dim); margin: 0 0 18px; line-height: 1.45; }
+  .code { font-family: ui-monospace, Consolas, monospace; font-size: 30px; letter-spacing: 4px; color: var(--gold); margin: 6px 0 20px; }
+  a.btn { display: block; padding: 14px; border-radius: 10px; text-decoration: none; font-weight: 600; margin-top: 10px; }
+  .play { background: var(--teal); color: #fff; }
+  .store { background: #2c2944; color: var(--text); }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">Тебя вызывают на дуэль!</h1>
+  <p id="sub">Одинаковые 5 вопросов, старт одновременно. Редкие ответы копают глубже.</p>
+  <div class="code" id="code"></div>
+  <a class="btn play" id="open" href="#">Открыть в игре</a>
+  <a class="btn store" id="store" href="https://play.google.com/store/apps/details?id=com.Zelbros.Veritylion">Скачать Veritylion в Google Play</a>
+  <p id="hint" style="margin-top:18px;font-size:14px">Если игра не открылась: открой её, нажми ДУЭЛЬ, вставь код и нажми ВОЙТИ.</p>
+</main>
+<script>
+  // the duel code from ?c=, letters and digits only
+  var code = (new URLSearchParams(location.search).get("c") || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 8);
+  var en = !/^ru\b/i.test(navigator.language || "");
+  if (en) {
+    document.documentElement.lang = "en";
+    document.title = "A duel in Veritylion";
+    document.getElementById("title").textContent = "You are challenged to a duel!";
+    document.getElementById("sub").textContent = "The same 5 questions, one start for both. Rare answers dig deeper.";
+    document.getElementById("open").textContent = "Open in the game";
+    document.getElementById("store").textContent = "Get Veritylion on Google Play";
+    document.getElementById("hint").textContent = "If the game did not open: open it, tap DUEL, paste the code and tap JOIN.";
+  }
+  document.getElementById("code").textContent = code;
+  var store = "https://play.google.com/store/apps/details?id=com.Zelbros.Veritylion";
+  var open = document.getElementById("open");
+  if (/android/i.test(navigator.userAgent) && code) {
+    // Android: the game if installed, else Google Play
+    var intent = "intent://duel?c=" + code + "#Intent;scheme=veritylion;package=com.Zelbros.Veritylion;S.browser_fallback_url=" + encodeURIComponent(store) + ";end";
+    open.href = intent;
+    setTimeout(function () { location.href = intent; }, 300);
+  } else {
+    open.href = code ? "veritylion://duel?c=" + code : store;
+  }
+</script>
+</body>
+</html>
