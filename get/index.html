@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VERITYLLION</title>
+<meta property="og:title" content="VERITYLLION — редкие ответы копают глубже">
+<meta property="og:description" content="Викторина с копанием: чем реже твой ответ, тем глубже копает Verity.">
+<style>
+  :root { --bg: #14121f; --panel: #1f1c30; --text: #f2eefc; --dim: #a9a3c4; --gold: #ffd85a; --teal: #1f7a6e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--text);
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; display: flex; align-items: center; justify-content: center; padding: 16px; }
+  main { background: var(--panel); border-radius: 14px; padding: 28px 22px; max-width: 420px; width: 100%; text-align: center; }
+  h1 { font-size: 24px; margin: 0 0 8px; letter-spacing: 2px; color: var(--gold); }
+  p { color: var(--dim); margin: 0 0 18px; line-height: 1.45; }
+  a.btn { display: block; padding: 14px; border-radius: 10px; text-decoration: none; font-weight: 600; margin-top: 10px; }
+  .play { background: var(--teal); color: #fff; }
+  .store { background: #2c2944; color: var(--text); }
+  .web { background: transparent; color: var(--gold); border: 2px solid var(--gold); }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<!-- 2026-12-07: the game's "share" link (Game.cs ShareUrl). Android goes to Google Play, iPhone to the App Store
+     once APPSTORE below is filled in; a computer sees both buttons. 2026-12-18: "play in the browser" (verityllion.io)
+     for everyone; an iPhone without the App Store link sees it instead of Google Play. -->
+<main>
+  <h1>VERITYLLION</h1>
+  <p id="sub">Викторина с копанием: на вопрос «назови…» пиши свой ответ. Чем реже он у других, тем глубже копает Verity.</p>
+  <a class="btn play" id="gp" href="https://play.google.com/store/apps/details?id=com.Zelbros.Veritylion">Скачать в Google Play</a>
+  <a class="btn store hidden" id="as" href="#">Скачать в App Store</a>
+  <a class="btn web" id="web" href="https://verityllion.io/">Играть в браузере</a>
+</main>
+<script>
+  var APPSTORE = ""; // the App Store page of the game, e.g. https://apps.apple.com/app/id0000000000
+  var en = !/^ru|^uk|^be|^kk/i.test(navigator.language || "");
+  if (en) {
+    document.documentElement.lang = "en";
+    document.getElementById("sub").textContent = "A digging quiz: answer “name a…” in your own words. The rarer your answer, the deeper Verity digs.";
+    document.getElementById("gp").textContent = "Get it on Google Play";
+    document.getElementById("as").textContent = "Download on the App Store";
+    document.getElementById("web").textContent = "Play in the browser";
+  }
+  var ua = navigator.userAgent || "";
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua);
+  var as = document.getElementById("as"), gp = document.getElementById("gp");
+  if (APPSTORE) { as.href = APPSTORE; as.classList.remove("hidden"); }
+  if (ios && APPSTORE) { gp.classList.add("hidden"); location.replace(APPSTORE); }
+  else if (ios) { gp.classList.add("hidden"); }
+  else if (android) { location.replace(gp.href); }
+</script>
+</body>
+</html>

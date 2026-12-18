@@ -1,0 +1,581 @@
+// Verityllion: answers added without a new build. The game downloads this file at every start (AnswerUpdates.cs).
+// Made by obnovlenie.py. Format as in Resources/Prompts: "@+ question", then "tier answer|answer2".
+
+@+ Name a primate
+3 neanderthal
+
+@+ Name an animal people keep as a pet
+3 lion|tiger|crocodile
+
+@+ Name an excuse for being late
+3 sleep
+
+@+ Name something a teacher uses in class
+0 fiber
+
+@+ Name something that creaks
+0 cricket
+
+@+ Name Italian food
+3 alfredo,alfreado|su filindeu,su filindu
+
+@+ Name a Michael Jackson song
+3 Billie Jean,billy
+
+@+ Name a card game someone might play when bored
+3 spider|Pitty Pat
+
+@+ Name a character from Friends
+3 Carl|Mark
+
+@+ Name a country with blue on its national flag
+3 Democratic Republic of the Congo,congo
+
+@+ Name a drink without alcohol
+3 kvass|Freeway
+
+@+ Name a famous robot
+3 Alpha 5,alpha
+
+@+ Name a famous tower
+3 World Trade Center Twin Towers,twin tower|Eiffel Tower,eiffle
+
+@+ Name a flower
+3 tournesol
+
+@+ Name a game show
+3 Awantura o kasę,awantura o kase
+
+@+ Name a girl's name
+3 Jesse
+
+@+ Name a houseplant
+3 rose|tulip
+
+@+ Name a job
+3 underwater welder,diver welder
+
+@+ Name a movie based on a comic book or comic strip
+3 Dog Man
+
+@+ Name a musical instrument
+3 oboe,obo
+
+@+ Name a nickname for a grandmother
+3 honey
+
+@+ Name a part of a shoe
+3 back
+
+@+ Name a sandwich
+3 salami sandwich,salam|McChicken,mchicken
+
+@+ Name a type of celebration
+3 holiday,holideys
+
+@+ Name a way to keep a message secret
+3 don't tell
+
+@+ Name a word kids say a lot
+3 candy
+
+@+ Name an Australian animal
+3 huntsman spider
+
+@+ Name an animal that lives in Africa
+3 flying squirrel
+
+@+ Name an anime
+3 Overflow
+
+@+ Name something a house has
+3 sofa|bulb,bulbs
+
+@+ Name something at a shopping mall
+3 sex toy
+
+@+ Name something at a zoo
+3 toilet|security
+
+@+ Name something baked in an oven
+3 duck|cake,Caek
+
+@+ Name something in a hospital
+3 toilet paper
+
+@+ Name something you buy at a pharmacy
+3 Dafalgan|Doliprane
+
+@+ Name something you can collect
+3 apple
+
+@+ Name Mexican food
+3 quesadilla,quesodia|avocado,avacado
+
+@+ Name a British king or queen
+3 Henry VIII,Henry the eighth,king Henry the eighth|George III,king George the third
+
+@+ Name a Marvel villain
+3 Swarm,sawrm|Absorbing Man,absorbent man
+
+@+ Name a Muppet
+3 Oscar the Grouch,oscar
+
+@+ Name a bank
+3 Cecilian Bank,cecilian
+
+@+ Name a beetle
+3 bombardier beetle,bombadeer,bombadeee,bombadier,bombadeir|christmas beetle,christamas,christmas
+
+@+ Name a board game
+3 Flip 7
+
+@+ Name a brand of 100% apple juice
+3 Rio d'Oro
+
+@+ Name a breakfast food
+3 porridge,porage,porege
+
+@+ Name a building type or architectural style
+3 auditorium
+
+@+ Name a candy bar
+3 Carambar
+
+@+ Name a candy sold at a gas station
+3 Lemonhead Ropes|lollipop,lolly|tongue painter,tounge painter|Feastables
+
+@+ Name a cartoon character
+3 Upin & Ipin,upin,upin and ipin
+
+@+ Name a character from The Lord of the Rings
+3 Gollum,golenm,golemn,golem
+
+@+ Name a character from The Simpsons
+3 Marvin Monroe,Marvin
+
+@+ Name a common item used to care for pets
+3 antiparasitic,anti parasite
+
+@+ Name a creative hobby
+3 coloring|crafts,crafting
+
+@+ Name a currency
+3 Malaysian ringgit,RM
+
+@+ Name a custom followed at weddings
+3 music|dress code
+
+@+ Name a dessert made with chocolate
+3 Dubai chocolate|banana split
+
+@+ Name a dish from Indian cuisine
+3 Punjabi chicken,chicken punjab,chicken punjabl
+
+@+ Name a dish you could order in a restaurant
+3 burger,burgue
+
+@+ Name a drink
+3 Solo
+
+@+ Name a famous fictional scientist
+3 Rick Sanchez,rick
+
+@+ Name a famous fictional villain
+3 Mr. Puzzles,Mr puzzled,Mr puzzle
+
+@+ Name a famous frog or toad
+3 Toadzilla
+
+@+ Name a famous monster (from movies, books or legends)
+3 Destoroyah,destroyah
+
+@+ Name a famous movie director
+3 Gareth Edwards
+
+@+ Name a famous museum
+3 American Museum of Natural History,American museum|The Mind Museum,Mind museum
+
+@+ Name a famous novel
+3 Nevermoor,neveemoor
+
+@+ Name a famous painter
+3 Romero Britto
+
+@+ Name a famous pair or duo
+3 Stokes Twins
+
+@+ Name a famous philosopher
+3 Max Stirner,max sturner
+
+@+ Name a famous rapper
+3 King Von
+
+@+ Name a famous singer or band
+3 CG5|Night Lovell,night lovwll
+
+@+ Name a famous spy (real or fictional)
+3 James Bond,oo7
+
+@+ Name a food people put in a burrito
+3 vegetables,veggie
+
+@+ Name a good feeling
+3 surprise,surprised|empathy
+
+@+ Name a hobby you do outside
+3 sports|running,marathon run
+
+@+ Name a holiday
+3 All Saints' Day,toussaint|Krishna Janmashtami,krishnajayanti
+
+@+ Name a horror game
+3 The Backrooms,backrooms
+
+@+ Name a horror movie
+3 Obsession|Scary Movie
+
+@+ Name a kind of cheese
+3 mozzarella,mozzelrela|string cheese,string
+
+@+ Name a lake
+3 Lake Weeroona,waroona,weroona
+
+@+ Name a literary device
+3 appositive,appositives,appostitives
+
+@+ Name a messenger or a web browser
+3 Snapchat,anapchat
+
+@+ Name a movie based on a comic
+3 Dog Man
+
+@+ Name a movie genre
+3 sci-fi horror,horror-ski fi
+
+@+ Name a music festival
+3 Hanwell Hootie
+
+@+ Name a palindrome (a word that reads the same backwards)
+3 tattarrattat,tattaratat,tattarattat
+
+@+ Name a part of a train
+3 cab,cockpit|whistle,wistle
+
+@+ Name a place where you are supposed to be quiet
+3 funeral home,funerarium
+
+@+ Name a plant grown as a crop
+3 calamansi
+
+@+ Name a racing or sports game
+3 Gran Turismo,grand torizmo|Extreme Car Driving Simulator,extreme driving
+
+@+ Name a safety instruction passengers may be asked to follow before takeoff
+3 put on your oxygen mask,put on mask
+
+@+ Name a salad
+3 candy salad
+
+@+ Name a shop or store in a mall
+3 Pizza Hut|Domino's
+
+@+ Name a singer known by one name
+3 Zazie,zazi
+
+@+ Name a skateboard trick
+3 ollie,oli
+
+@+ Name a soccer club
+3 Manchester United,Manchester,MU
+
+@+ Name a sound an animal makes (like "moo")
+3 cluck,cot cot,Cot
+
+@+ Name a spicy food
+3 Takis,tskis,tskid,takid
+
+@+ Name a sports competition whose winner receives a trophy
+3 NFL
+
+@+ Name a summer Olympic sport
+3 beach volleyball,beach-volley
+
+@+ Name a superpower
+3 super vision|domain expansion
+
+@+ Name a thing exchanged during holidays
+3 red envelope,angpow
+
+@+ Name a tool
+3 scissors,sciccor|mop
+
+@+ Name a type of building material used to build a house
+3 clay
+
+@+ Name a type of construction vehicle
+3 crane,crwine
+
+@+ Name a type of party
+3 political party,polotics party
+
+@+ Name a type of party entertainment
+3 party poppers|game
+
+@+ Name a type of puzzle
+3 word puzzle,word
+
+@+ Name a type of saw
+3 electric saw,electric
+
+@+ Name a type of toy vehicle made of plastic
+3 RC car,rc
+
+@+ Name a type of traffic sign
+3 no parking,do not park
+
+@+ Name a video game with a sports theme
+3 EA Sports FC,FC
+
+@+ Name a warning shown on a triangular road sign
+3 caution|yield,yeild
+
+@+ Name a way to say "hello" in another language
+3 wesh|chào,chao|konnichiwa,koniciwa
+
+@+ Name a word that describes Verity
+3 nice|helpful,helping|smiling,smile
+
+@+ Name a word that means "beautiful"
+3 bonita
+
+@+ Name an Asian dish
+3 soup dumplings,soup dumplimgs
+
+@+ Name an animal that can fly
+3 maya bird,maya
+
+@+ Name an animal that can weigh 500 pounds
+3 sturgeon,sturge
+
+@+ Name an app where you can video call
+3 Snapchat,snap
+
+@+ Name an emoji
+3 skull and crossbones,skull cross
+
+@+ Name an insect
+3 bombardier beetle,bombadeer,bombaderi
+
+@+ Name an island
+3 Rhodes,rhode
+
+@+ Name something a book has
+3 letters,letter
+
+@+ Name something at a construction site
+3 planks,plank
+
+@+ Name something in a garden
+3 bonsai
+
+@+ Name something in a park
+3 trampoline,in ground trampoline
+
+@+ Name something people are afraid of
+3 beards|spiders,arachnophobia
+
+@+ Name something powered by a battery
+3 car,csr
+
+@+ Name something sweet
+3 sugar cane,sugar came
+
+@+ Name something that smells good
+3 perfume,perfume or cologne
+
+@+ Name something too heavy for one person to lift
+3 boulder,rock
+
+@+ Name something wireless
+3 laptop,latop
+
+@+ Name something you associate with China
+3 martial arts,chinese style martial arts
+
+@+ Name something you associate with Italy
+3 fettuccine Alfredo,pasta Alfredo
+
+@+ Name something you do in the kitchen
+3 saute,sautw|cut
+
+@+ Name something you need for a picnic
+3 family
+
+@+ Name a kind of dance
+3 Indian dance,indian,idian
+
+@+ Name a Disney villain
+3 Wicked Witch,the wicked witch,the wicked withc
+
+@+ Name a food made with mushrooms
+3 ravioli,raviolli|spaghetti bolognese,spagetti bolonaise
+
+@+ Name a tarot card
+3 queen|king|ace
+
+@+ Name a kind of cookie
+3 caramel
+
+@+ Name a girl's name starting with "M"
+3 Macy,mace
+
+@+ Name a food starting with "L"
+3 lemon juice
+
+@+ Name a type of door
+3 dark oak door,dark oak|bamboo door,bamboo|birch|oak
+
+@+ Name a chocolate brand
+3 Milkybar,milk bar|Reese's Cups
+
+@+ Name a food starting with "C"
+3 cooked rice
+
+@+ Name a task a robot can do at home
+3 do homework,solve homework
+
+@+ Name a Nintendo character (like Mario)
+3 Dr. Mario
+
+@+ Name a brand of makeup
+3 Libellule
+
+@+ Name a button found inside an elevator
+3 level 1
+
+@+ Name a character from an adventure story
+3 Elsa,elza
+
+@+ Name a famous YouTuber
+3 Doctor Donut|Caylus|Foltyn|Kaycee Rice|Firelight
+
+@+ Name a famous internet meme
+3 troll
+
+@+ Name a famous landmark
+3 North Pole,the north pole
+
+@+ Name a famous pirate (real or fictional)
+3 Patchy
+
+@+ Name a famous song
+3 labour,Labour by paris paloma|Sleep Well
+
+@+ Name a famous wall
+3 Gum Wall,wall of gum
+
+@+ Name a famous writer
+3 José Rizal,dr jose rizal
+
+@+ Name a food made with beans
+3 enchilada,enchilida
+
+@+ Name a food starting with "A"
+3 apple candy
+
+@+ Name a fruit
+3 sweet berry,sweet berries,sweet berrues
+
+@+ Name a gift for a teacher
+3 apple,appe
+
+@+ Name a hairstyle
+3 buzz cut,buzz
+
+@+ Name a job someone might have at a school
+3 teacher's helper|line leader|line monitor|food server
+
+@+ Name a job working with animals
+3 animal control|pest control
+
+@+ Name a poisonous plant or mushroom
+3 nightshade,nightshade flower
+
+@+ Name a room in a house
+3 movie room
+
+@+ Name a school subject
+3 values education
+
+@+ Name a shade of brown, yellow or orange
+3 brownish yellow
+
+@+ Name a shade of purple
+3 fuchsia,fushia
+
+@+ Name a snack
+3 Lay's
+
+@+ Name a song that mentions dancing
+3 Better When I'm Dancin',better when i'm dancing
+
+@+ Name a tech company
+3 Xidax
+
+@+ Name a tennis term
+3 hit
+
+@+ Name a type of sports competition
+3 SEA Games
+
+@+ Name a way to help yourself sleep
+3 lullaby
+
+@+ Name a way to say goodbye
+3 wave
+
+@+ Name a way to score points in a sport
+3 hit,hitting
+
+@+ Name a word that ends with "man"
+3 enderman
+
+@+ Name an American football team
+3 Tennessee Oilers,the Tennessee oilers
+
+@+ Name an animal starting with "R"
+3 roly-poly,rolly Polly
+
+@+ Name an animal with a color in its name
+3 red monkey|orange frog
+
+@+ Name an internet slang word
+3 ts|huzz,huss|twin
+
+@+ Name an online game
+3 Bloons TD 6
+
+@+ Name something Verity can find in Minecraft
+3 bread|grass
+
+@+ Name something a computer has
+3 plug|chip
+
+@+ Name something an astronaut needs
+3 helmet and suit
+
+@+ Name something at the beach
+3 mattress
+
+@+ Name something on an airplane
+3 stair
+
+@+ Name something you buy at a supermarket
+3 smoked pepper,smoked peper|condom
+
+@+ Name something you need a license for
+3 exotic pet,exotic pets
+
+@+ Name something you should not do near Verity
+3 hurt|kill
